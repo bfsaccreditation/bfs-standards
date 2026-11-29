@@ -1,0 +1,39 @@
+{
+  "title": "Bureau of Fitness Standards: Fitness Standards and Policy Documents",
+  "description": "Published competency standards, methodology, policies, terms of reference and related governance documents of the Bureau of Fitness Standards (BFS), an independent standards-setting, personnel-certification and provider-accreditation body operated under Active India Health and Fitness Trust. Personnel certification schemes are structured in line with ISO/IEC 17024; NABCB accreditation is being pursued. This snapshot reflects the documents published on https://bureauoffitness.org as retrieved on 29 November 2026.",
+  "upload_type": "publication",
+  "publication_type": "standard",
+  "access_right": "open",
+  "license": "cc-by-nc-nd-4.0",
+  "version": "1.0",
+  "publication_date": "2026-11-28",
+  "creators": [
+    {
+      "name": "Bureau of Fitness Standards",
+      "affiliation": "Active India Health and Fitness Trust"
+    }
+  ],
+  "keywords": [
+    "Bureau of Fitness Standards",
+    "BFS",
+    "fitness standards",
+    "competency standards",
+    "personnel certification",
+    "ISO/IEC 17024",
+    "continuing professional development",
+    "provider accreditation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://bureauoffitness.org",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-standard"
+    },
+    {
+      "identifier": "https://bureauoffitness.org/transparency.html",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

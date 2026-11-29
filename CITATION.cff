@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this repository or, preferably, the specific BFS document you used. After a Zenodo DOI is minted, prefer that DOI."
+type: standard
+title: "Bureau of Fitness Standards: Fitness Standards and Policy Documents"
+version: "1.0"
+date-released: "2026-11-28"
+url: "https://bureauoffitness.org"
+abstract: "Published competency standards, methodology, policies, terms of reference and related governance documents of the Bureau of Fitness Standards (BFS), an independent standards-setting, personnel-certification and provider-accreditation body operated under Active India Health and Fitness Trust. This snapshot reflects the documents published on bureauoffitness.org as retrieved on 29 November 2026."
+keywords:
+  - Bureau of Fitness Standards
+  - BFS
+  - fitness standards
+  - competency standards
+  - personnel certification
+  - ISO/IEC 17024
+  - continuing professional development
+  - provider accreditation
+license: CC-BY-NC-ND-4.0
+license-url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+authors:
+  - name: "Bureau of Fitness Standards"
+    affiliation: "Active India Health and Fitness Trust"
+    website: "https://bureauoffitness.org"
+    email: "accreditation@bureauoffitness.org"
+contact:
+  - name: "Bureau of Fitness Standards"
+    email: "accreditation@bureauoffitness.org"
+    website: "https://bureauoffitness.org"
