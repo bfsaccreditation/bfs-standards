@@ -1,9 +1,23 @@
+<p align="center">
+  <img src="../assets/bfs-seal.png" width="96" alt="Bureau of Fitness Standards seal">
+</p>
+
+<p align="center">
+  <img alt="Forms: Templates & applications" src="https://img.shields.io/badge/Forms-Templates_&_applications-ffc857?style=for-the-badge&labelColor=07080c">
+  <img alt="Edition: 1.0" src="https://img.shields.io/badge/Edition-1.0-11d4b4?style=for-the-badge&labelColor=07080c">
+  <a href="https://bureauoffitness.org"><img alt="Website: bureauoffitness.org" src="https://img.shields.io/badge/Website-bureauoffitness.org-11d4b4?style=for-the-badge&labelColor=07080c"></a>
+</p>
+
+<p align="center"><img src="../assets/divider-gold-cyan.svg" alt="" width="100%"></p>
+
 # Forms and templates
 
-These supporting documents appear on the published BFS document register.
-They are not themselves competency standards. Official PDFs are in
-[`pdf/`](pdf/); official spreadsheets are in [`spreadsheets/`](spreadsheets/).
-The official file is authoritative.
+These supporting documents appear on the published BFS document register. They are not themselves competency standards. Official PDFs are in [`pdf/`](pdf/); official spreadsheets are in [`spreadsheets/`](spreadsheets/). The official file is authoritative.
+
+> [!NOTE]
+> The official PDF or spreadsheet is authoritative. Markdown files in this folder are reading copies.
+
+## 📝 Published forms and templates
 
 | Document | Edition | Official file | Website page |
 | --- | --- | --- | --- |
@@ -21,3 +35,11 @@ Accreditation Scheme (BFS-SCH-01) and, where stated, BFS-POL-10. BFS-SCH-01
 and the Institute Accreditation Application Pack are published on the website
 but are not included in this repository (see the root README).
 
+
+<p align="center"><img src="../assets/divider-teal-gold.svg" alt="" width="100%"></p>
+
+<p align="center">
+  <img src="../assets/bfs-seal.png" width="72" alt="Bureau of Fitness Standards seal">
+  <br>
+  <a href="https://bureauoffitness.org">bureauoffitness.org</a>
+</p>

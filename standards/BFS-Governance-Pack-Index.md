@@ -10,6 +10,20 @@ retrieved: 2026-11-29
 canonical: The PDF is the authoritative publication; this Markdown is a reading copy.
 ---
 
+<!-- bfs-visual-header -->
+<p align="center">
+  <img src="../assets/bfs-seal.png" width="72" alt="Bureau of Fitness Standards seal">
+</p>
+
+<p align="center">
+  <img alt="Document: BFS-Governance-Pack-Index" src="https://img.shields.io/badge/Document-BFS--Governance--Pack--Index-11d4b4?style=for-the-badge&labelColor=07080c">
+  <img alt="Edition: —" src="https://img.shields.io/badge/Edition-—-ffc857?style=for-the-badge&labelColor=07080c">
+  <img alt="Status: Published" src="https://img.shields.io/badge/Status-Published-11d4b4?style=for-the-badge&labelColor=172554">
+</p>
+
+<p align="center"><img src="../assets/divider-teal-gold.svg" alt="" width="100%"></p>
+
+
 # Governance Document Pack: Index
 
 Bureau of Fitness Standards · bureauoffitness.org

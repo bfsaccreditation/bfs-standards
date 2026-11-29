@@ -11,6 +11,20 @@ retrieved: 2026-11-29
 canonical: Reading copy of the published scheme page. The consolidated Competency Standards PDF is the official standard.
 ---
 
+<!-- bfs-visual-header -->
+<p align="center">
+  <img src="../assets/bfs-seal.png" width="72" alt="Bureau of Fitness Standards seal">
+</p>
+
+<p align="center">
+  <img alt="Document: BFS-STD-1369-S104" src="https://img.shields.io/badge/Document-BFS--STD--1369--S104-11d4b4?style=for-the-badge&labelColor=07080c">
+  <img alt="Edition: 1.0" src="https://img.shields.io/badge/Edition-1.0-ffc857?style=for-the-badge&labelColor=07080c">
+  <img alt="Status: Published" src="https://img.shields.io/badge/Status-Published-11d4b4?style=for-the-badge&labelColor=172554">
+</p>
+
+<p align="center"><img src="../assets/divider-teal-gold.svg" alt="" width="100%"></p>
+
+
 *BFS 1369 · S104 · Level 2*
 
 # S104 Strength and Conditioning Coach

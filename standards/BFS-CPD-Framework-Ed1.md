@@ -12,6 +12,20 @@ retrieved: 2026-11-29
 canonical: The PDF is the authoritative publication; this Markdown is a reading copy.
 ---
 
+<!-- bfs-visual-header -->
+<p align="center">
+  <img src="../assets/bfs-seal.png" width="72" alt="Bureau of Fitness Standards seal">
+</p>
+
+<p align="center">
+  <img alt="Document: BFS-CPD" src="https://img.shields.io/badge/Document-BFS--CPD-11d4b4?style=for-the-badge&labelColor=07080c">
+  <img alt="Edition: 1.0" src="https://img.shields.io/badge/Edition-1.0-ffc857?style=for-the-badge&labelColor=07080c">
+  <img alt="Status: Published" src="https://img.shields.io/badge/Status-Published-11d4b4?style=for-the-badge&labelColor=172554">
+</p>
+
+<p align="center"><img src="../assets/divider-teal-gold.svg" alt="" width="100%"></p>
+
+
 # BFS CPD Framework
 Bureau of Fitness Standards · Edition 1.0 · November 2026 (corrected 28 November 2026)
 

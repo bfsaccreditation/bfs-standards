@@ -17,3 +17,11 @@ This file records what is in the repository, not a private drafting history.
 - BFS-AGR-01, BFS-SCH-01 and the Institute Accreditation Application Pack
   are published on the website but are not included in this snapshot (see
   the README).
+
+## Repository presentation — 29 November 2026
+
+- Added the BFS seal, a colour hero banner, section dividers and an icon set
+  under `assets/`, and a 1280×640 social preview image.
+- Styled the root README, the standards catalogue and the forms catalogue
+  with badges, callout boxes and the seal. Normative document text is
+  unchanged; each document Markdown file now has a small visual header only.

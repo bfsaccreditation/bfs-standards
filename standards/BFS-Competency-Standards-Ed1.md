@@ -12,6 +12,20 @@ retrieved: 2026-11-29
 canonical: The PDF is the authoritative publication; this Markdown is a reading copy.
 ---
 
+<!-- bfs-visual-header -->
+<p align="center">
+  <img src="../assets/bfs-seal.png" width="72" alt="Bureau of Fitness Standards seal">
+</p>
+
+<p align="center">
+  <img alt="Document: BFS-STD-1369" src="https://img.shields.io/badge/Document-BFS--STD--1369-11d4b4?style=for-the-badge&labelColor=07080c">
+  <img alt="Edition: 1.0" src="https://img.shields.io/badge/Edition-1.0-ffc857?style=for-the-badge&labelColor=07080c">
+  <img alt="Status: Published" src="https://img.shields.io/badge/Status-Published-11d4b4?style=for-the-badge&labelColor=172554">
+</p>
+
+<p align="center"><img src="../assets/divider-teal-gold.svg" alt="" width="100%"></p>
+
+
 # BFS Competency Standards
 Bureau of Fitness Standards · Personnel standards family 1369 · Edition 1.0 · November 2026 (corrected 28 November 2026)
 

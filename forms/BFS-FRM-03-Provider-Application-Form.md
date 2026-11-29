@@ -12,6 +12,20 @@ retrieved: 2026-11-29
 canonical: The PDF is the authoritative publication; this Markdown is a reading copy.
 ---
 
+<!-- bfs-visual-header -->
+<p align="center">
+  <img src="../assets/bfs-seal.png" width="72" alt="Bureau of Fitness Standards seal">
+</p>
+
+<p align="center">
+  <img alt="Document: BFS-FRM-03" src="https://img.shields.io/badge/Document-BFS--FRM--03-11d4b4?style=for-the-badge&labelColor=07080c">
+  <img alt="Edition: 1.0" src="https://img.shields.io/badge/Edition-1.0-ffc857?style=for-the-badge&labelColor=07080c">
+  <img alt="Status: Published" src="https://img.shields.io/badge/Status-Published-11d4b4?style=for-the-badge&labelColor=172554">
+</p>
+
+<p align="center"><img src="../assets/divider-teal-gold.svg" alt="" width="100%"></p>
+
+
 # Application Form: BFS CPD Provider Accreditation
 ### BFS · Form BFS-FRM-03 · Edition 1.0 · 21 November 2026 (corrected 28 November 2026)
 Use this form to apply for provider accreditation under the BFS CPD Provider Accreditation Scheme (BFS-SCH-01), with at least one activity for approval. Complete every section, attach the evidence listed, and email the form and attachments to info@bureauoffitness.org with the subject "CPD provider application – [organisation name]". Fees are published on the BFS Fees page and are confirmed in writing before assessment starts. This is BFS's own scheme; it is not a regulated qualification or government recognition.

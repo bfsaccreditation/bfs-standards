@@ -12,6 +12,20 @@ retrieved: 2026-11-29
 canonical: The PDF is the authoritative publication; this Markdown is a reading copy.
 ---
 
+<!-- bfs-visual-header -->
+<p align="center">
+  <img src="../assets/bfs-seal.png" width="72" alt="Bureau of Fitness Standards seal">
+</p>
+
+<p align="center">
+  <img alt="Document: BFS-FRM-04" src="https://img.shields.io/badge/Document-BFS--FRM--04-11d4b4?style=for-the-badge&labelColor=07080c">
+  <img alt="Edition: 1.0" src="https://img.shields.io/badge/Edition-1.0-ffc857?style=for-the-badge&labelColor=07080c">
+  <img alt="Status: Published" src="https://img.shields.io/badge/Status-Published-11d4b4?style=for-the-badge&labelColor=172554">
+</p>
+
+<p align="center"><img src="../assets/divider-teal-gold.svg" alt="" width="100%"></p>
+
+
 # Assessor Checklist: BFS CPD Provider Accreditation
 ### Bureau of Fitness Standards (BFS) · Form BFS-FRM-04 · Edition 1.0 · 21 November 2026
 For use by members of the Provider Assessment Panel under the BFS CPD Provider Accreditation Scheme (BFS-SCH-01). Each of the two assessors completes a checklist independently before agreeing a joint recommendation. The Accreditation Committee, not the assessor, makes the decision.
