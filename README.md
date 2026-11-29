@@ -9,6 +9,7 @@
 <p align="center">
   <a href="LICENSE"><img alt="Licence: CC BY-NC-ND 4.0" src="https://img.shields.io/badge/Licence-CC_BY--NC--ND_4.0-ffc857?style=for-the-badge&labelColor=07080c"></a>
   <img alt="Edition: 1.0" src="https://img.shields.io/badge/Edition-1.0-11d4b4?style=for-the-badge&labelColor=07080c">
+  <a href="https://doi.org/10.5281/zenodo.24663060"><img alt="DOI: 10.5281/zenodo.24663060" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24663060-67e8f9?style=for-the-badge&labelColor=172554"></a>
   <a href="standards/README.md"><img alt="Documents: 29" src="https://img.shields.io/badge/Documents-29-67e8f9?style=for-the-badge&labelColor=172554"></a>
   <a href="https://bureauoffitness.org"><img alt="Website: bureauoffitness.org" src="https://img.shields.io/badge/Website-bureauoffitness.org-11d4b4?style=for-the-badge&labelColor=07080c"></a>
   <a href="https://bureauoffitness.org/transparency.html"><img alt="Docs: Transparency register" src="https://img.shields.io/badge/Docs-Transparency_register-ffc857?style=for-the-badge&labelColor=07080c"></a>
