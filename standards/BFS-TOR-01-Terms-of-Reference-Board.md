@@ -39,7 +39,7 @@ Bureau of Fitness Standards · bureauoffitness.org
 Issued by BFS management as an interim edition. It will be reviewed and ratified by the Governing Board at its first meeting after the committees are constituted. All seats are currently open; no members have been appointed.
 
 ## 1. Purpose
-Active India Health and Fitness Trust, a registered public charitable trust established in 2008 (India), is the legal body that owns BFS. The Governing Board governs BFS, an independent standards and certification body operated under the Trust. It sets strategy, approves policies and budgets, appoints the committees, and holds management to account. It does not take individual certification decisions.
+A registered public charitable trust established in 2008 is the legal body that owns BFS. The Governing Board governs BFS, an independent standards and certification body operated under the Trust. It sets strategy, approves policies and budgets, appoints the committees, and holds management to account. It does not take individual certification decisions.
 
 ## 2. Functions
 1. Approve the BFS constitution, strategy, annual plan and budget.

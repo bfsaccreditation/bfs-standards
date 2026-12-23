@@ -31,7 +31,7 @@ canonical: Reading copy of the published scheme page. The consolidated Competenc
 
 Analyses human movement using biomechanical principles, identifies technique faults and loading risks, and designs evidence-informed exercise modifications and graded loading progressions, including return-to-lift progressions after clearance from a health professional. Mentors other fitness professionals.
 
-> BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026; NABCB accreditation is being pursued. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021). Edition 1.0, November 2026.
+> BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021). Edition 1.0, November 2026.
 
 ## 1. Scope
 

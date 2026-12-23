@@ -36,7 +36,7 @@ Bureau of Fitness Standards · bureauoffitness.org
 |**Owner**|Governing Board|
 |**Review**|Every 3 years, or sooner if requirements change|
 
-BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026. BFS does not currently hold accreditation to ISO/IEC 17024. In India, the national accreditation body for certification of persons is NABCB (Quality Council of India); NABCB accepts an application after a body has operated its certification for at least six months and issued certificates. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021). BFS is not currently a member of ICREPs or any international register network.
+BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026. BFS does not currently hold accreditation to ISO/IEC 17024. The national accreditation body for certification of persons is NABCB; NABCB accepts an application after a body has operated its certification for at least six months and issued certificates. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021). BFS is not currently a member of ICREPs or any international register network.
 
 ## Phase 1 · Foundation
 Under way (November 2026)

@@ -37,7 +37,7 @@ Bureau of Fitness Standards · Personnel standards family 1369 · Edition 1.0 ·
 |**Review**|At least every 3 years, or sooner if the evidence or the requirements change|
 |**Contact**|info@bureauoffitness.org · https://bureauoffitness.org|
 
-BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026; NABCB accreditation is being pursued. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
+BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
 
 ## 1. Introduction
 These standards define what a competent fitness professional knows and can do in each role, how that competence is assessed, and how it is kept current. Each standard is a certification scheme in the sense used by ISO/IEC 17024: it states the scope, the job and task description, the required competence, eligibility, the code of conduct, assessment methods and criteria, surveillance, recertification, and suspension and withdrawal rules.

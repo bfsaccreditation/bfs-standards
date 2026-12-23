@@ -42,7 +42,7 @@ Issued by BFS management as an interim edition. It will be reviewed and ratified
 Secretariat / BFS office Governing Board Impartiality Committee Administration, records, register BFS governance · strategy · committees Safeguards impartiality · reports to Board Standards Council Certification Committee Accreditation Committee Examination Panel Scheme committee · owns standards Sole certification decisions CPD providers & activities Psychometrics · items · pass marks Independent of the original decision Appeals Panel Complaints & Disciplinary Panel Hears appeals against decisions Complaints · sanctions FIREWALL: training is separated from certification (ISO/IEC 17024 clause 4.3, 5.2) External training and CPD providers May train candidates or offer approved CPD. Never set or mark BFS examinations, never sit on the Certification Committee for their own learners, never decide certification. <!-- End of picture text -->
 
 ## Legal status
-BFS is an independent body operated under Active India Health and Fitness Trust, a registered public charitable trust established in 2008 (India).
+BFS is an independent body, operated under a registered public charitable trust established in 2008.
 
 The Trust is the legal owner of BFS. BFS operates with its own independent committees, website, email, branding and ring-fenced accounts. Decisions on BFS standards, certification, accreditation, complaints and appeals are taken only by BFS committees, not by the Trust’s other activities or any partner organisation.
 
@@ -77,6 +77,6 @@ The Trust’s own health and fitness services are a separate activity. People in
 - **Openness.** Terms of reference, policies, the register, fee schedule and the annual impartiality report are public.
 
 ## Status
-47 seats defined; none filled at the date of issue. Until the committees are constituted, decisions are taken under interim Governing Board and Secretariat oversight. BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026; NABCB accreditation is being pursued. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
+47 seats defined; none filled at the date of issue. Until the committees are constituted, decisions are taken under interim Governing Board and Secretariat oversight. BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
 
 Bureau of Fitness Standards · info@bureauoffitness.org · https://bureauoffitness.org · Uncontrolled when printed; check the Transparency page for the current edition.

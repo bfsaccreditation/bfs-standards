@@ -199,6 +199,6 @@ Approval can be suspended or withdrawn if a provider stops meeting the criteria,
 Making a complaint or appeal never leads to unfair treatment of the person who raised it. All complaints and appeals, and the actions taken, are recorded and reviewed at management review.
 
 ## 8. Status
-BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026; NABCB accreditation is being pursued. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
+BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
 
 Bureau of Fitness Standards · info@bureauoffitness.org · https://bureauoffitness.org · Uncontrolled when printed; check the Transparency page for the current edition.

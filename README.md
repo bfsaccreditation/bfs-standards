@@ -38,10 +38,10 @@ This repository is a public, citable snapshot of the standards and policy docume
 
 ## What BFS is
 
-The Bureau of Fitness Standards (BFS) is an independent, not-for-profit standards-setting, personnel-certification and provider-accreditation body operated under Active India Health and Fitness Trust. BFS sets competency standards for fitness professionals, accredits training providers and academies against its published Provider Quality Standard, and certifies individuals through independent examinations.
+The Bureau of Fitness Standards (BFS) is an independent, not-for-profit personnel-certification and provider-accreditation body. BFS publishes competency standards for fitness professionals, accredits training providers and academies against its published Provider Quality Standard, and certifies individuals through independent examinations.
 
 > [!IMPORTANT]
-> BFS’s personnel certification schemes are structured in line with ISO/IEC 17024; NABCB accreditation is being pursued. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
+> BFS’s personnel certification schemes are structured in line with ISO/IEC 17024. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
 
 Website: <https://bureauoffitness.org>  
 Contact: <info@bureauoffitness.org> · <accreditation@bureauoffitness.org>
@@ -133,7 +133,7 @@ A document-by-document list, with source URLs, is in [`standards/README.md`](sta
 
 | File | Source | Reason omitted |
 | --- | --- | --- |
-| BFS-AGR-01 Provider Agreement (specimen) | https://bureauoffitness.org/docs/BFS-AGR-01-Provider-Agreement.pdf | The specimen names a specific Indian city that BFS public materials are not to specify, and it uses a prohibited accreditation-claim phrase (in a clause forbidding providers to describe the accreditation that way). |
+| BFS-AGR-01 Provider Agreement (specimen) | https://bureauoffitness.org/docs/BFS-AGR-01-Provider-Agreement.pdf | The specimen names a specific city that BFS public materials are not to specify, and it uses a prohibited accreditation-claim phrase (in a clause forbidding providers to describe the accreditation that way). |
 | BFS-SCH-01 BFS CPD Provider Accreditation Scheme | https://bureauoffitness.org/docs/BFS-SCH-01-CPD-Provider-Accreditation-Scheme.pdf | The scheme text uses a prohibited accreditation-claim phrase (in a clause forbidding providers to describe the accreditation that way). |
 | Institute Accreditation Application Pack (pack edition 1.3) | https://bureauoffitness.org/docs/BFS-Institute-Accreditation-Application-Pack.pdf | The published pack states a founding year for BFS that this public copy is not allowed to carry, and it uses prohibited accreditation-claim phrases (in a clause forbidding applicants to describe BFS or themselves that way). |
 

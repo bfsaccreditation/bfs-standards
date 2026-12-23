@@ -30,7 +30,7 @@ Bureau of Fitness Standards · bureauoffitness.org
 
 All documents are at https://bureauoffitness.org/docs/ and listed on https://bureauoffitness.org/transparency.html.
 
-BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026; NABCB accreditation is being pursued. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
+BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021).
 
 Index updated 28 November 2026.
 

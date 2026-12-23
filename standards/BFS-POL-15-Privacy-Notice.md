@@ -37,7 +37,7 @@ Bureau of Fitness Standards · bureauoffitness.org
 |**Review**|Every 3 years, or sooner if requirements change|
 
 ## 1. Who we are
-The Bureau of Fitness Standards (BFS) is responsible for the personal data described here. BFS is an independent standards and certification body, operated under Active India Health and Fitness Trust, a registered public charitable trust established in 2008 (India). Contact for privacy questions and requests: info@bureauoffitness.org (subject "Privacy").
+The Bureau of Fitness Standards (BFS) is responsible for the personal data described here. BFS is an independent standards and certification body, operated under a registered public charitable trust established in 2008. Contact for privacy questions and requests: info@bureauoffitness.org (subject "Privacy").
 
 ## 2. What we collect and why
 |**Data**|**Purpose**|**Basis**|

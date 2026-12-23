@@ -38,7 +38,7 @@ Bureau of Fitness Standards · bureauoffitness.org
 |Issued by BFS i Governing Boa i|management as an interim edition. It will be reviewed and ratified by the rd at its first meeting after the committees are constituted.|
 
 ## Legal parent and ring-fencing
-BFS is an independent standards and certification body, operated under Active India Health and Fitness Trust, a registered public charitable trust established in 2008 (India).
+BFS is an independent standards and certification body, operated under a registered public charitable trust established in 2008.
 
 The Trust is the legal owner. BFS maintains its own committees, website, email, branding and ring-fenced accounts. Decisions are taken only by BFS committees (see section 5 for the interim arrangement while committees are being constituted). The Trust’s health and fitness services are a separate activity; anyone involved in delivering them is recused from every BFS decision involving that activity. No partner organisation may control or direct a BFS decision.
 

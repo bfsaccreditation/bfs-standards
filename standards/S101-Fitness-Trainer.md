@@ -31,7 +31,7 @@ canonical: Reading copy of the published scheme page. The consolidated Competenc
 
 Plans, delivers and reviews safe, effective exercise sessions for apparently healthy adults, one-to-one and in small groups, in gym, studio, outdoor and online settings. Screens clients before exercise and refers anyone outside this scope to a suitable health professional.
 
-> BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026; NABCB accreditation is being pursued. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021). Edition 1.0, November 2026.
+> BFS’s personnel certification schemes are structured in line with ISO/IEC 17024:2026. BFS does not currently hold accreditation to ISO/IEC 17024. Formerly accredited by NABET (QCI), No. PCB007, for certification of persons under ISO/IEC 17024:2012 (2018 to 2021). Edition 1.0, November 2026.
 
 ## 1. Scope
 
